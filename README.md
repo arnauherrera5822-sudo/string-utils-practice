@@ -14,4 +14,4 @@ A tiny collection of string helper functions, built as a practice project for le
 python -m pytest test_main.py
 ```
 
-Import the functions directly form `main.py` in your own scripts.
+Import the functions directly from `main.py` in your own scripts.
